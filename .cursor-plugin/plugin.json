@@ -1,0 +1,31 @@
+{
+  "name": "searchmaster-aeo",
+  "displayName": "SearchMaster AEO",
+  "version": "0.1.0",
+  "description": "Free AI search visibility (AEO) audit powered by the SearchMaster MCP server: 5-engine competitor ranks, cited-source multipliers, and an OWN / CLAIM / EARN / CORRECT fix list.",
+  "author": {
+    "name": "SearchMaster"
+  },
+  "homepage": "https://searchmaster.app",
+  "repository": "https://github.com/alexsofronas/searchmaster-skill",
+  "license": "MIT",
+  "keywords": [
+    "aeo",
+    "geo",
+    "ai-search",
+    "visibility",
+    "seo",
+    "mcp",
+    "searchmaster"
+  ],
+  "category": "integrations",
+  "tags": [
+    "aeo",
+    "seo",
+    "mcp",
+    "marketing"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json",
+  "logo": "assets/icon-512.png"
+}

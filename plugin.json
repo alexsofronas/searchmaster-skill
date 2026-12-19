@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "searchmaster-aeo",
+  "version": "0.1.0",
+  "description": "Free AI search visibility (AEO) audit powered by the SearchMaster MCP server.",
+  "author": {
+    "name": "SearchMaster",
+    "url": "https://searchmaster.app"
+  },
+  "homepage": "https://searchmaster.app/",
+  "repository": "https://github.com/alexsofronas/searchmaster-skill",
+  "keywords": [
+    "aeo",
+    "ai-search",
+    "visibility",
+    "seo"
+  ]
+}

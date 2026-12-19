@@ -1,0 +1,8 @@
+__pycache__/
+/searchmaster-aeo/
+.DS_Store
+sample-audit.md
+sample-audit/
+gtm-post-draft.md
+.env
+.env.*

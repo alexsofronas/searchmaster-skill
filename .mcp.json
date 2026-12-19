@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "searchmaster": {
+      "type": "http",
+      "url": "https://oowilxxepsyzpjnubyyk.supabase.co/functions/v1/get-top-competitors"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "searchmaster",
+  "owner": {
+    "name": "SearchMaster"
+  },
+  "metadata": {
+    "description": "Free AI search visibility (AEO) skill from SearchMaster (searchmaster.app)"
+  },
+  "plugins": [
+    {
+      "name": "searchmaster-aeo",
+      "source": "./",
+      "description": "Audit how ChatGPT, Claude, Gemini, Grok and Perplexity rank a brand against its competitors, find the cited sources that decide it, and get a fix list split into OWN / CLAIM / EARN / CORRECT."
+    }
+  ]
+}
